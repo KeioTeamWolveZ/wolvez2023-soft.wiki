@@ -49,7 +49,9 @@ repositoryの中でbranchが複数使用される環境は以下の通りです�
 repositoryに変更を加えるには，編集者としてpcを登録する必要があります．ここでは，その登録方法について順に記載していきます．必要となる作業のみを書き連ねていくため，理由や仕組みが気になる人は検索してみてください．  
 ## 公開鍵・秘密鍵の生成
 **【windowsの場合】**  
-①vscodeでターミナルを開く or [GitBash](https://gitforwindows.org/)をダウンロードして開く（お勧め）  
+①vscodeでターミナルを開く or [GitBash](https://gitforwindows.org/)をダウンロードして開く（推奨）  
+**【macの場合】**  
+①vscodeでターミナルを開く　or terminalを開く（推奨）  
 ②以下コマンドをコピペ（GitBashの場合には右クリックからペースト）  
   ```terminal
   cd
@@ -62,6 +64,7 @@ repositoryに変更を加えるには，編集者としてpcを登録する必�
   ```
   cat PUBファイル名.pub | pbcopy
   ```
-⑥repositoryオーナーが公開鍵をrepositoryに登録
+⑥repositoryオーナーが公開鍵をrepositoryに登録  
+> <img width="720" alt="スクリーンショット 2023-03-15 15 53 15" src="https://user-images.githubusercontent.com/92346511/225230591-81e06feb-63ff-45de-a070-7db6adf816f0.png">  
 
-**【mac・ubuntuの場合】**  
+****
