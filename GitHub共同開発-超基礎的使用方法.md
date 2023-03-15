@@ -37,10 +37,31 @@ repositoryとは，以下のようなひとまとまりとして使用されま�
 
 # 3. branchとは
 branchとは，repositoryの中でもさらにまとまりを分けている単位のことです.  
-repositoryを作成すると自動的にデフォルトのbrnachが作成され，branchの名前も`main`か`master`のどちらかになります．（本repositoryは`main`）.  
+repositoryを作成すると自動的にデフォルトのbrnachが作成され，branchの名前も`main`か`master`のどちらかになります．（本repositoryの場合は`main`）.  
 repositoryの中でbranchが複数使用される環境は以下の通りです．
 * 長い開発のバージョン管理.  
   * ある一つのシステムに**A**という機能の追加を完了した➡︎開発の一区切りとしてbranchを分け，Aまでの機能がある開発環境，A追加後さらに別の機能の開発を進める開発環境に分ける等.  
 * 最終的なプロジェクトの完成系の候補となる複数の開発環境の作成.  
   * デフォルトのブランチ(`main`)以外のbranchは，デフォルトのブランチの更新用としても使用される.  
     ➡︎第三者が，ローカル環境にrepositoryを**clone（ダウンロードに似ているが後に詳細記載）できるのはデフォルトbranchのみ**
+***
+# 4. repositoryに公開鍵を登録
+repositoryに変更を加えるには，編集者としてpcを登録する必要があります．ここでは，その登録方法について順に記載していきます．必要となる作業のみを書き連ねていくため，理由や仕組みが気になる人は検索してみてください．  
+## 公開鍵・秘密鍵の生成
+**【windowsの場合】**  
+①vscodeでターミナルを開く or [GitBash](https://gitforwindows.org/)をダウンロードして開く（お勧め）  
+②以下コマンドをコピペ（GitBashの場合には右クリックからペースト）  
+  ```terminal
+  cd
+  cd .ssh
+  ssh-keygen
+  ```
+③以後全てEnterのみ ➡︎ ここまでで公開鍵・秘密鍵が生成される  
+④以下コマンドでPUBファイル（*.pub）＝公開鍵が生成されていることと，ファイル名を確認（おそらく`id_rsa.pub`が生成済み？）  
+⑤以下コマンドで公開鍵をコピー  
+  ```
+  cat PUBファイル名.pub | pbcopy
+  ```
+⑥repositoryオーナーが公開鍵をrepositoryに登録
+
+**【mac・ubuntuの場合】**  
