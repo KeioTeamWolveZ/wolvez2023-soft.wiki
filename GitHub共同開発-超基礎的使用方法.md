@@ -79,6 +79,7 @@ repositoryに変更を加えるには，編集者としてpcを登録する必�
   cat PUBファイル名.pub | pbcopy
   ```
 ⑥repositoryオーナーが公開鍵をrepositoryに登録  
+* 自分アカウントの設定画面にて公開鍵を登録しておくと，そのPCからは自分で作成したrepositoryすべてにアクセス可能になる
 > <img width="800" alt="スクリーンショット 2023-03-15 15 53 15" src="https://user-images.githubusercontent.com/92346511/225230591-81e06feb-63ff-45de-a070-7db6adf816f0.png">  
 
 # 5. repositoryをローカル環境にclone
