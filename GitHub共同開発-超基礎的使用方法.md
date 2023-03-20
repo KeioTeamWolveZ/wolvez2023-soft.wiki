@@ -1,9 +1,9 @@
 # 目次
-## 導入
-1. はじめに
-1. repository (リポジトリ) とは
-1. branch (ブランチ) とは
-## 実践
+[**導入**](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#%E5%B0%8E%E5%85%A5-1)
+1. [はじめに](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#1-%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
+1. [repository (リポジトリ) とは](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#2-repository%E3%81%A8%E3%81%AF)
+1. [branch (ブランチ) とは](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#3-branch%E3%81%A8%E3%81%AF)
+**実践**
 4. repositoryに公開鍵を登録
 1. repositoryをローカル環境に**clone (クローン)**
 1. ローカルbranchの確認
