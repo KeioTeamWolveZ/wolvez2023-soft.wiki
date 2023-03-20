@@ -10,11 +10,11 @@
 1. [repositoryをローカル環境に**clone (クローン)**](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#5-repository%E3%82%92%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%ABclone)
 1. [ローカルbranchの確認](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#6-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABbranch%E3%81%AE%E7%A2%BA%E8%AA%8D)
 1. [ローカルbranchの切り替え](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#7-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABbranch%E3%81%AE%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88)
-1. 新規branchの作成
-1. ローカルbranch変更点のpush (プッシュ)
-1. リモートbranch変更点のpull (プル)
-1. 最新のリモートrepositoryを読み込み
-1. リモート・ローカルbranchの変更点のマージ
+1. [新規branchの作成](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#8-%E6%96%B0%E8%A6%8Fbranch%E3%81%AE%E4%BD%9C%E6%88%90)
+1. [ローカルbranch変更点のpush (プッシュ)](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#9-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABbranch%E5%A4%89%E6%9B%B4%E7%82%B9%E3%81%AEpush)
+1. [リモートbranch変更点のpull (プル)](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#10-%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88branch%E5%A4%89%E6%9B%B4%E7%82%B9%E3%81%AEpull)
+1. [最新のリモートrepositoryを読み込み](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#11-%E6%9C%80%E6%96%B0%E3%81%AE%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88repository%E3%82%92%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF)
+1. ~~リモート・ローカルbranchの変更点のマージ~~　必要であれば追記
 ***
 # 導入
 ***
