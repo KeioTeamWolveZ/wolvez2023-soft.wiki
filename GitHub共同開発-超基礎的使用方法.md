@@ -4,12 +4,12 @@
 1. [repository (リポジトリ) とは](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#2-repository%E3%81%A8%E3%81%AF)
 1. [branch (ブランチ) とは](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#3-branch%E3%81%A8%E3%81%AF)  
 
-**実践**  
+[**実践**](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#%E5%AE%9F%E8%B7%B5)  
 
-4. repositoryに公開鍵を登録
-1. repositoryをローカル環境に**clone (クローン)**
-1. ローカルbranchの確認
-1. ローカルbranchの切り替え
+4. [repositoryに公開鍵を登録](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#4-repository%E3%81%AB%E5%85%AC%E9%96%8B%E9%8D%B5%E3%82%92%E7%99%BB%E9%8C%B2)
+1. [repositoryをローカル環境に**clone (クローン)**](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#5-repository%E3%82%92%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%ABclone)
+1. [ローカルbranchの確認](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#6-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABbranch%E3%81%AE%E7%A2%BA%E8%AA%8D)
+1. [ローカルbranchの切り替え](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#7-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABbranch%E3%81%AE%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88)
 1. 新規branchの作成
 1. ローカルbranch変更点のpush (プッシュ)
 1. リモートbranch変更点のpull (プル)
@@ -106,7 +106,7 @@ git branch
 ```
 git checkout `移動先branch名`
 ```
-# 8. ローカルbranchの切り替え
+# 8. 新規branchの作成
 現在のローカルbranchの内容・環境がそのまま新規branchの環境になる
 何かしらの変更を加えてpushすることでリモートbranchにも作成・反映される
 ```
