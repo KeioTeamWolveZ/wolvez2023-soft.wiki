@@ -6,12 +6,15 @@
 ## 実践
 4. repositoryに公開鍵を登録
 1. repositoryをローカル環境に**clone (クローン)**
+1. ローカルbranchの確認
 1. ローカルbranchの切り替え
-1. branchの作成
+1. 新規branchの作成
 1. ローカルbranch変更点のpush (プッシュ)
 1. リモートbranch変更点のpull (プル)
-1. リモート・ローカルbranchの変更点のマージ
 1. 最新のリモートrepositoryを読み込み
+1. リモート・ローカルbranchの変更点のマージ
+***
+# 導入
 ***
 # 1. はじめに
 GitHubは様々な用途で使用されていますが，本来の役目としては「**作成したコードの公開・エンジニアの共同開発**」です．
@@ -43,7 +46,15 @@ repositoryの中でbranchが複数使用される環境は以下の通りです�
   * ある一つのシステムに**A**という機能の追加を完了した➡︎開発の一区切りとしてbranchを分け，Aまでの機能がある開発環境，A追加後さらに別の機能の開発を進める開発環境に分ける等.  
 * 最終的なプロジェクトの完成系の候補となる複数の開発環境の作成.  
   * デフォルトのブランチ(`main`)以外のbranchは，デフォルトのブランチの更新用としても使用される.  
-    ➡︎第三者が，ローカル環境にrepositoryを**clone（ダウンロードに似ているが後に詳細記載）できるのはデフォルトbranchのみ**
+    ➡︎第三者が，ローカル環境にrepositoryを**clone（ダウンロードに似ているが後に詳細記載）できるのはデフォルトbranchのみ**  
+## ローカルbranchとリモートbranch
+ローカル環境に対して，インターネット上のrepositoryが有している環境をリモート環境と呼んだりします．それに準じて各branchに対しても，ローカルのbranchをローカルbranch，リモートのbranchをリモートbranchといいます．ややこしいですが，大事な違いなので理解しておきましょう．  
+* ローカルbranch  
+  * 実際にコードを書いたりファイルの追加・削除を行える，いわゆるローカル環境で，**そのPCでしか見ることができない**．  
+* リモートbranch  
+  * ユーザーがpushしない限り変更されることのない環境で，いわゆるインターネット上のbranch**どこからでも見られる**．
+***
+# 実践
 ***
 # 4. repositoryに公開鍵を登録
 repositoryに変更を加えるには，編集者としてpcを登録する必要があります．ここでは，その登録方法について順に記載していきます．必要となる作業のみを書き連ねていくため，理由や仕組みが気になる人は検索してみてください．  
@@ -60,11 +71,59 @@ repositoryに変更を加えるには，編集者としてpcを登録する必�
   ```
 ③以後全てEnterのみ ➡︎ ここまでで公開鍵・秘密鍵が生成される  
 ④以下コマンドでPUBファイル（*.pub）＝公開鍵が生成されていることと，ファイル名を確認（おそらく`id_rsa.pub`が生成済み？）  
+## 公開鍵の登録
 ⑤以下コマンドで公開鍵をコピー  
   ```
   cat PUBファイル名.pub | pbcopy
   ```
 ⑥repositoryオーナーが公開鍵をrepositoryに登録  
-> <img width="720" alt="スクリーンショット 2023-03-15 15 53 15" src="https://user-images.githubusercontent.com/92346511/225230591-81e06feb-63ff-45de-a070-7db6adf816f0.png">  
+> <img width="800" alt="スクリーンショット 2023-03-15 15 53 15" src="https://user-images.githubusercontent.com/92346511/225230591-81e06feb-63ff-45de-a070-7db6adf816f0.png">  
 
-****
+# 5. repositoryをローカル環境にclone
+cloneとは，github上にある環境（リモート環境）をローカル環境にコピーするようなイメージです．しかし，一度コピーして終わるのであればダウンロードで済みますが，**clone**することによってローカル・リモートの変更をお互いに反映させることができるようになります．
+**【windowsの場合】**  
+①vscodeでターミナルを開く or [GitBash](https://gitforwindows.org/)をダウンロードして開く（推奨）  
+**【macの場合】**  
+①vscodeでターミナルを開く　or terminalを開く（推奨）  
+②[cdコマンド](https://www.ibm.com/docs/ja/aix/7.1?topic=c-cd-command)でcloneしたいディレクトリに移動  
+②①で以下コマンドを実行．尚，cloneしたい`該当repository`は以下画像の画面からsshをコピー．
+```
+git clone `該当repository`
+```
+> <img width="800" alt="image" src="https://user-images.githubusercontent.com/92346511/226313703-b070f01c-8ce5-46d2-a6fb-4de62d22b075.png">
+
+***
+以下，コマンド説明が主
+
+# 6. ローカルbranchの確認
+出力のうち`*`があるbranchが現在自分がいるbranch
+```
+git branch
+```
+# 7. ローカルbranchの切り替え
+```
+git checkout `移動先branch名`
+```
+# 8. ローカルbranchの切り替え
+現在のローカルbranchの内容・環境がそのまま新規branchの環境になる
+何かしらの変更を加えてpushすることでリモートbranchにも作成・反映される
+```
+git checkout -b `新規branch名`
+```
+# 9. ローカルbranch変更点のpush
+基本はローカルbranchと同じbranchにpushするが，別のbranchにpushすることもできる（できるだけだからしないで）
+```
+git add `変更のあるファイルパス・フォルダパス`　`複数あれば並列記述可能`
+git commit -m `どのような変更を加えたかのメモのようなメッセージ`
+git push origin `pushしたいリモートbranch名`
+```
+# 10. リモートbranch変更点のpull
+他人がpushした内容をリモートbranchからローカルbranchに反映させる．
+```
+git pull origin `pullしたいリモートbranch名`
+```
+# 11. 最新のリモートrepositoryを読み込み
+他人が新しくbranchを作成した場合等は一度fetchする必要がある
+```
+git fetch
+```
