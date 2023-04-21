@@ -8,7 +8,7 @@
   ![image](https://user-images.githubusercontent.com/92346511/231075903-fc269500-b88f-44ca-8bf9-c6f36ef92dd8.png)
 ## ラズパイのAP化
 **AP化設定の別wiki参照**：　　
-[**[旧OS]-cansat（ラズパイ）のAP化**](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/%5B%E6%96%B0OS%5D-cansat%EF%BC%88%E3%83%A9%E3%82%BA%E3%83%91%E3%82%A4%EF%BC%89%E3%81%AEAP%E5%8C%96)
+[**[旧OS]-cansat（ラズパイ）のAP化**](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/%5B%E6%96%B0OS%5D-cansat%EF%BC%88%E3%83%A9%E3%82%BA%E3%83%91%E3%82%A4%EF%BC%89%E3%81%AEAP%E5%8C%96)  
 [[新OS]-cansat（ラズパイ）のAP化](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/%5B%E6%96%B0OS%5D-cansat%EF%BC%88%E3%83%A9%E3%82%BA%E3%83%91%E3%82%A4%EF%BC%89%E3%81%AEAP%E5%8C%96)
 ## PCから接続
 * VNCveiwerの検索欄で接続先ipを入力.  
