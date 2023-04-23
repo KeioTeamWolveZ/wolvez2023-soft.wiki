@@ -117,7 +117,7 @@ git checkout -b `新規branch名`
 基本はローカルbranchと同じbranchにpushするが，別のbranchにpushすることもできる（できるだけだからしないで）
 ```
 git add `変更のあるファイルパス・フォルダパス`　`複数あれば並列記述可能`
-git commit -m `どのような変更を加えたかのメモのようなメッセージ`
+git commit -m "`どのような変更を加えたかのメモのようなメッセージ`"
 git push origin `pushしたいリモートbranch名`
 ```
 # 10. リモートbranch変更点のpull
