@@ -16,7 +16,7 @@
 1. [リモートbranch変更点のpull (プル)](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#10-%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88branch%E5%A4%89%E6%9B%B4%E7%82%B9%E3%81%AEpull)
 1. [最新のリモートrepositoryを読み込み](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#11-%E6%9C%80%E6%96%B0%E3%81%AE%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88repository%E3%82%92%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF)
 1. [自身の変更を削除してpull](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#12-%E8%87%AA%E8%BA%AB%E3%81%AE%E5%A4%89%E6%9B%B4%E7%82%B9%E3%82%92%E5%89%8A%E9%99%A4%E3%81%97%E3%81%A6pull)  
-1. [commitの削除](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/_edit#13-commit%E3%81%AE%E5%89%8A%E9%99%A4)
+1. [commitの削除](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#13-commit%E3%81%AE%E5%89%8A%E9%99%A4)
 1. ~~リモート・ローカルbranchの変更点のマージ~~　必要であれば追記
 ***
 # 導入
