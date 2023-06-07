@@ -1,3 +1,4 @@
+**Last Update：2023/06/07, Masato Inoue**
 # 目次
 [**導入**](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#%E5%B0%8E%E5%85%A5-1)
 1. [はじめに](https://github.com/KeioTeamWolvez2023/wolvez2023-soft/wiki/GitHub%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-%E8%B6%85%E5%9F%BA%E7%A4%8E%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#1-%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
@@ -126,7 +127,25 @@ git push origin `pushしたいリモートbranch名`
 git pull origin `pullしたいリモートbranch名`
 ```
 # 11. 最新のリモートrepositoryを読み込み
-他人が新しくbranchを作成した場合等は一度fetchする必要がある
+他人が新しくbranchを作成した場合等は一度`fetch`する必要がある
 ```
 git fetch
+```
+# 12. 自身の変更点を削除してpull
+他人が`push`したものを`pull`しようとした際に，現在の変更点を先に`commit`しろ，と怒られることがしばしば．  
+しかし，どこかのパラメータをいじっただけで大した変更を加えていないから，`push`して変に壊したくない．という時に使えるのが以下のコマンド． 　
+```
+git reset --hard
+```
+これは，前回`pull`（`push`していれば`push`）をしてから変更を加えたところを無かったことにすることができる．
+# 13. commitの削除
+**自身が行った**直前の`commit`の削除を行うためには以下のコマンドを入力
+```
+git reset --soft HEAD^
+```
+これだけでも`commit`を削除することはできるが，変更されたファイルは`add`された状態，ステージされた状態である．  
+したがって，ローカルでの変更点（保存状況）はそのままにして，一旦`add`と`commit`どちらも取り消してまっさらにしたい，という場合には以下のコマンドを入力すれば良い．
+```
+git reset --soft HEAD^
+git reset HEAD
 ```
