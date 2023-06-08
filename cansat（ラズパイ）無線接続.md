@@ -14,7 +14,11 @@
 * VNCveiwerの検索欄で接続先ipを入力.  
   * AP化した後のラズパイのipアドレスはAP化が完了した際に表示されるので要確認（AP化をONにするためのbashファイルにも記載.）  
 * `username`と`password`を入力.  
-  * `username`：**pi**  
-  * `password`(同bashファイルに記載)：**wolvez2023**
+  * ２０２３年度 　
+    * `username`：**wolvez2023**  
+    * `password`(同bashファイルに記載)：**wolvez2023**
+  * ２０２２年度 　
+    * `username`：**pi**  
+    * `password`(同bashファイルに記載)：**wolvez2023**
 * 次回以降パスワード記憶に✅
   
