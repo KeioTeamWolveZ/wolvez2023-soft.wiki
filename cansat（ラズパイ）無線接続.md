@@ -19,6 +19,6 @@
     * `password`(同bashファイルに記載)：**wolvez2023**
   * 2022年度 　
     * `username`：**pi**  
-    * `password`(同bashファイルに記載)：**wolvez2023**
+    * `password`(同bashファイルに記載)：**wolvez2022**
 * 次回以降パスワード記憶に✅
   
