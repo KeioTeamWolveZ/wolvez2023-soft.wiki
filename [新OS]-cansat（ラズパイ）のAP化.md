@@ -3,15 +3,15 @@
 ここでは，その使用手順，注意事項等を説明する．
 ## 手順
 ### AP化オン（**初回**）
-`bullseye_setup/ap_setup/setup_ap.sh`を実行
+`bullseye_setup/ap/setup_ap.sh`を実行
 * 諸々のインストールも込みでファイル一個に含まれている
 * 実行を終えたら**`sudo reboot`で適用**
 ### AP化オフ
-`bullseye_setup/ap_setup/ap_off.sh`を実行
+`bullseye_setup/ap/ap_off.sh`を実行
 * ファイル一つの実行のみ
 * 実行を終えたら**`sudo reboot`で適用**
 ### AP化オン（**2回目以降**）
-`bullseye_setup/ap_setup/ap_off.sh`を実行
+`bullseye_setup/ap/ap_off.sh`を実行
 * ファイル一つの実行のみ
 * 実行を終えたら**`sudo reboot`で適用**
 ***
