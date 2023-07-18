@@ -68,18 +68,18 @@ repositoryに変更を加えるには，編集者としてpcを登録する必�
 ①vscodeでターミナルを開く or [GitBash](https://gitforwindows.org/)をダウンロードして開く（推奨）  
 **【macの場合】**  
 ①vscodeでターミナルを開く　or terminalを開く（推奨）  
-②以下コマンドをコピペ（GitBashの場合には右クリックからペースト）  
+②ホームディレクトリで以下コマンドをコピペ（GitBashの場合には右クリックからペースト）  
   ```terminal
   cd
-  cd .ssh
   ssh-keygen
   ```
 ③以後全てEnterのみ ➡︎ ここまでで公開鍵・秘密鍵が生成される  
 ④以下コマンドでPUBファイル（*.pub）＝公開鍵が生成されていることと，ファイル名を確認（おそらく`id_rsa.pub`が生成済み？）  
 ## 公開鍵の登録
-⑤以下コマンドで公開鍵をコピー  
+⑤以下コマンドで公開鍵を表示し，コピー  
   ```
-  cat PUBファイル名.pub | pbcopy
+  cd .ssh
+  cat PUBファイル名.pub
   ```
 ⑥repositoryオーナーが公開鍵をrepositoryに登録  
 * 自分アカウントの設定画面にて公開鍵を登録しておくと，そのPCからは自分で作成したrepositoryすべてにアクセス可能になる
