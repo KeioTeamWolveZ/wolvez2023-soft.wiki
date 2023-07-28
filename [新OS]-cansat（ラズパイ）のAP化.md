@@ -7,11 +7,11 @@
 * 諸々のインストールも込みでファイル一個に含まれている
 * 実行を終えたら **`sudo reboot`で適用**
 ### AP化オフ
-`bullseye_setup/ap/ap_off.sh`を実行
+`Desktop/ap_ip(n)/ap_off.sh`を実行
 * ファイル一つの実行のみ
 * 実行を終えたら **`sudo reboot`で適用**
 ### AP化オン（**2回目以降**）
-`bullseye_setup/ap/ap_off.sh`を実行
+`Desktop/ap_ip(n)/ap_off.sh`を実行
 * ファイル一つの実行のみ
 * 実行を終えたら **`sudo reboot`で適用**
 ***
